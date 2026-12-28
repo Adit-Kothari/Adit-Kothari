@@ -1,6 +1,6 @@
 ﻿# Hi, I'm Adit Kothari
 
-Electronics & Instrumentation Engineering student at BITS Pilani (2028). I build Python tools for edge AI and data collection, and mobile-first websites.
+Electronics & Instrumentation Engineering student at BITS Pilani (2028). I build Python tools for edge AI and data collection, and mobile-first websites. Always learning new tools and happy to collaborate on any project.
 
 ## Projects
 
